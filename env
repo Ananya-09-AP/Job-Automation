@@ -1,0 +1,17 @@
+# ── Ocean.io ─────────────────────────────────────────────
+# Sign up at ocean.io using: 23bsit105ananyaap@skacas.ac.in
+# Then get key from: ocean.io → Settings → API
+OCEAN_API_KEY=api_bnH1VP_YBe3DTSVVFekHsrHzjkIixnc1ETMqDDh
+
+# ── Prospeo ──────────────────────────────────────────────
+# Sign up at app.prospeo.io → get key from API page
+PROSPEO_API_KEY=pk_27ef80f028cd17c1d87264c0159a513545a52283241da94a9f6bec5e8bcf83cf
+
+# ── Brevo ────────────────────────────────────────────────
+# Sign up at app.brevo.com → Settings → API Keys → Generate
+BREVO_API_KEY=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
+
+# ── Your sender details ──────────────────────────────────
+# Use your student email or your custom domain email
+SENDER_EMAIL=23bsit105ananyaap@skacas.ac.in
+SENDER_NAME=Ananya AP
