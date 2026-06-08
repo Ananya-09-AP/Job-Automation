@@ -12,7 +12,7 @@ python main.py stripe.com
 seed domain
     │
     ▼
-Stage 1 — Ocean.io     find lookalike company domains
+Stage 1 — Apollo.io     find lookalike company domains
     │
     ▼
 Stage 2 — Prospeo      find C-suite/VP contacts + their emails
@@ -29,7 +29,7 @@ Stage 3 — Brevo        send personalized outreach emails
 ### Step 1 — Accounts to create
 | Service  | URL                  | Sign up with                          |
 |----------|----------------------|---------------------------------------|
-| Ocean.io | ocean.io             | 23bsit105ananyaap@skacas.ac.in        |
+| Apollo.io | Apollo.io             | 23bsit105ananyaap@skacas.ac.in        |
 | Prospeo  | app.prospeo.io/api   | any email                             |
 | Brevo    | app.brevo.com        | any email                             |
 
